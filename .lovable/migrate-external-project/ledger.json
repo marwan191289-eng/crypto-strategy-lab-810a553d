@@ -1,0 +1,68 @@
+{
+  "source": "https://github.com/marwan191289-eng/crypto-strategy-tracker.git",
+  "capabilities": [
+    {
+      "capability": "code",
+      "source": "Expo / React Native crypto strategy tracker with desk, coin record and rules screens",
+      "outcome": "Rebuild as a TanStack Start web application, preserving the strategy engine, bundled candles, live desk and three languages",
+      "status": "in_progress",
+      "next_action": "Scaffold the web app and migrate the source functionality"
+    },
+    {
+      "capability": "schema",
+      "source": "No database schema detected",
+      "outcome": "No database migration required",
+      "status": "not_applicable",
+      "next_action": "None"
+    },
+    {
+      "capability": "records",
+      "source": "Bundled BTC and ETH four-hour candles from 2022-01-01 through 2026-11-30",
+      "outcome": "Copy the bundled market data into the web app",
+      "status": "in_progress",
+      "next_action": "Verify candle counts and strategy results"
+    },
+    {
+      "capability": "auth",
+      "source": "No authentication or user records detected",
+      "outcome": "No user migration required",
+      "status": "not_applicable",
+      "next_action": "None"
+    },
+    {
+      "capability": "external_provider",
+      "source": "Binance public four-hour kline market data",
+      "outcome": "Preserve the public Binance market-data integration for the live desk",
+      "status": "in_progress",
+      "next_action": "Verify live loading and graceful failure in the browser"
+    },
+    {
+      "capability": "public_endpoints",
+      "source": "No app-owned API routes, callbacks or webhooks detected",
+      "outcome": "No endpoint migration required",
+      "status": "not_applicable",
+      "next_action": "None"
+    },
+    {
+      "capability": "schedules",
+      "source": "No scheduled jobs detected",
+      "outcome": "No schedule migration required",
+      "status": "not_applicable",
+      "next_action": "None"
+    },
+    {
+      "capability": "secrets",
+      "source": "No user-owned secrets required; Binance market data is public",
+      "outcome": "No secrets to migrate",
+      "status": "not_applicable",
+      "next_action": "None"
+    },
+    {
+      "capability": "verification",
+      "source": "Source strategy tests and production screens",
+      "outcome": "Run strategy tests and exercise the web app's core flows",
+      "status": "pending",
+      "next_action": "Run tests, typecheck and browser verification"
+    }
+  ]
+}

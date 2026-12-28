@@ -5,8 +5,8 @@
       "capability": "code",
       "source": "Expo / React Native crypto strategy tracker with desk, coin record and rules screens",
       "outcome": "Rebuild as a TanStack Start web application, preserving the strategy engine, bundled candles, live desk and three languages",
-      "status": "in_progress",
-      "next_action": "Scaffold the web app and migrate the source functionality"
+      "status": "verified",
+      "next_action": "None"
     },
     {
       "capability": "schema",
@@ -18,9 +18,9 @@
     {
       "capability": "records",
       "source": "Bundled BTC and ETH four-hour candles from 2022-01-01 through 2026-11-30",
-      "outcome": "Copy the bundled market data into the web app",
-      "status": "in_progress",
-      "next_action": "Verify candle counts and strategy results"
+      "outcome": "Verified 10,770 consecutive four-hour candles per coin, 2022-01-01 00:00 UTC through 2026-11-30 20:00 UTC; valid OHLC and risk-sized simulation results",
+      "status": "verified",
+      "next_action": "None"
     },
     {
       "capability": "auth",
@@ -32,9 +32,9 @@
     {
       "capability": "external_provider",
       "source": "Binance public four-hour kline market data",
-      "outcome": "Preserve the public Binance market-data integration for the live desk",
-      "status": "in_progress",
-      "next_action": "Verify live loading and graceful failure in the browser"
+      "outcome": "Verified actual Binance loading and client refresh fallback for insufficient market history; historical research remains available",
+      "status": "verified",
+      "next_action": "None"
     },
     {
       "capability": "public_endpoints",
@@ -60,9 +60,9 @@
     {
       "capability": "verification",
       "source": "Source strategy tests and production screens",
-      "outcome": "Run strategy tests and exercise the web app's core flows",
-      "status": "pending",
-      "next_action": "Run tests, typecheck and browser verification"
+      "outcome": "10 tests passed; build OK; browser verified Arabic/English/Turkish, optimizer, three walk-forward folds, BTC/ETH CSV downloads from lab and records, rules, and hydration in Asia/Dubai",
+      "status": "verified",
+      "next_action": "None"
     }
   ]
 }

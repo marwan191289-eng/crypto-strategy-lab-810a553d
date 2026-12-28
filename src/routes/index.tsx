@@ -1,5 +1,5 @@
 import { useQueryClient, useSuspenseQuery } from "@tanstack/react-query";
-import { createFileRoute, Link, type ErrorComponentProps } from "@tanstack/react-router";
+import { ClientOnly, createFileRoute, Link, type ErrorComponentProps } from "@tanstack/react-router";
 import { ArrowLeft, ArrowRight, FlaskConical, RefreshCw, ShieldCheck, TestTube2, TrendingDown } from "lucide-react";
 import { useMemo } from "react";
 
@@ -89,7 +89,7 @@ function Index() {
             <p className="mt-2 max-w-2xl text-sm leading-6 text-muted-foreground">{t.liveDeskCaption}</p>
           </div>
           <div className="flex items-center gap-3">
-            {live.updatedAt ? <span className="text-xs text-muted-foreground">{fill(t.updatedAt, { time: clock(new Date(live.updatedAt)) })}</span> : null}
+            {live.updatedAt ? <ClientOnly fallback={<span className="text-xs text-muted-foreground">{fill(t.updatedAt, { time: "—" })}</span>}><span className="text-xs text-muted-foreground">{fill(t.updatedAt, { time: clock(new Date(live.updatedAt)) })}</span></ClientOnly> : null}
             <Button
               variant="outline"
               size="sm"

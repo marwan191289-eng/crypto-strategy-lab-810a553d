@@ -28,3 +28,5 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- Serialize the per-request Query cache with the router's dehydrate/hydrate hooks so the first browser render uses the server's market-data snapshot.
